@@ -1,3 +1,4 @@
+#shell
 import basic
 
 while True:
