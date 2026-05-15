@@ -1,7 +1,7 @@
-# NovaScript — Project Backlog & Planning
+# GRAXESHELL — Project Backlog & Planning
 
 ## Project Overview
-NovaScript is a general-purpose interpreted mini-programming language built to demonstrate core compiler construction stages: Lexical Analysis, Syntax Analysis, and Tree-Walk Interpretation.
+GraxeShell is a general-purpose interpreted mini-programming language built to demonstrate core compiler construction stages: Lexical Analysis, Syntax Analysis, and Tree-Walk Interpretation.
 
 ---
 
@@ -142,7 +142,7 @@ NovaScript is a general-purpose interpreted mini-programming language built to d
 - [ ] Add dictionary / hash-map data type
 - [ ] Add type coercion (e.g. NUM + STR auto-converts)
 - [ ] Add multi-line string literals (triple-quote syntax)
-- [ ] Add standard library file (`stdlib.ns`)
+- [ ] Add standard library file (`stdlib.gx`)
 - [ ] Add import/module system
 - [ ] Add proper REPL with history support
 - [ ] Add optional static type annotations
