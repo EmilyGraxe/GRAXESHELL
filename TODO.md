@@ -138,7 +138,7 @@ NovaScript is a general-purpose interpreted mini-programming language built to d
 
 ---
 
-## Future Improvements (Post-Exam)
+## Future Improvements
 - [ ] Add dictionary / hash-map data type
 - [ ] Add type coercion (e.g. NUM + STR auto-converts)
 - [ ] Add multi-line string literals (triple-quote syntax)
